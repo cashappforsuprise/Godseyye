@@ -1,8 +1,7 @@
-# 🛡️ Aegis-Prime OS
-**Proprietor:** William Brown
-**Status:** Genesis Complete
-
-## 🚀 Quick Start
-1. Build Kernel: `cd kernel && cargo build --release`
-2. Start Brain: `cd brain && pip install -r requirements.txt && python neural_shield/orchestrator.py`
-3. Engage Prosperity: `cd prosperity && cargo run`
+src/
+  aso_bootstrap.py
+  aso_signal_pipeline.py
+  protocols/
+    p25_stub.py
+    tetra_stub.py
+    trunking_stub.py
