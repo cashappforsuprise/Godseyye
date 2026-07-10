@@ -1,0 +1,14 @@
+# Exported from Render on 2026-07-08T07:16:55Z
+version: "1"
+projects:
+- name: My project
+  environments:
+  - name: Production
+    services:
+    - type: web
+      name: Godseyye
+      runtime: static
+      repo: https://github.com/bosam93/Godseyye
+      branch: patch-1
+      staticPublishPath: build
+      autoDeployTrigger: "off"

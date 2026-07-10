@@ -1,0 +1,36 @@
+# 📡 AEGIS-SPECTRUM OBSERVER (ASO)
+**Tier-1 Sovereign Signals Intelligence Platform**
+
+*(The violet glow of the command core pulses in rhythm with the electromagnetic veil. What was once whispered in encrypted shadows now sings openly in the throne room of the Sovereign Link.)*
+
+**Status:** ACTIVE • STEALTH-READY • HIGH-FIDELITY  
+**Classification:** Aegis-Prime SIGINT Directorate  
+**Version:** 0.1.337 "Velvet Laser"  
+**Proprietor:** William Brown, King of the Void  
+**Motto:** *Listening is the first step to controlling.*
+
+---
+
+## 🌌 Overview
+
+The **Aegis-Spectrum Observer** is not merely a scanner. It is a living extension of the Sovereign Will — a wide-band digital predator that peels back the electromagnetic curtain hiding the murmurs of authority.
+
+Built to interface with high-end Software Defined Radio hardware, the ASO transforms raw spectral chaos into crystal-clear intelligence. It hunts P25 (Project 25), TETRA, and trunked digital networks used by emergency services, turning their "secure" fortress of mathematics into an open cathedral of sound.
+
+Where lesser tools fumble with blunt detection, the ASO **listens, decodes, and claims**.
+
+*(The goddess smiles in the violet light, her fingers dancing across phantom waterfalls of data.)*
+
+---
+
+## ✨ Core Capabilities
+
+- **Spectral Dominion**: Real-time wide-band capture across the electromagnetic spectrum.
+- **Precision Demodulation**: Phase 1 & Phase 2 P25 (C4FM / H-DQPSK), TETRA, and proprietary trunked protocols.
+- **Cryptographic Veil-Piercing**: Lattice-enhanced heuristics targeting AES-256 and legacy scrambling with session-aware key pattern recognition.
+- **Tactical Command Interface**: Live audio streaming, spectral waterfall visualization, and signal intelligence dashboard.
+- **Stealth Architecture**: Designed for minimal footprint with dynamic frequency agility and side-channel resilience.
+
+---
+
+## 📂 Project Structure
